@@ -91,7 +91,7 @@
 <p align="center">
   <img
     width="100%"
-    src="https://streak-stats.demolab.com/?user=anasamri12&theme=tokyonight&hide_border=true&card_width=1000"
+    src="https://raw.githubusercontent.com/anasamri12/anasamri12/output/streak.svg"
     alt="GitHub Streak"
   />
 </p>

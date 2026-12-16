@@ -1,6 +1,6 @@
 name: Generate profile cards
 
-# Builds every self-hosted image used in README.md (snake, stats, top languages)
+# Builds every self-hosted image used in README.md (snake, stats, top languages, streak)
 # and publishes them together to the `output` branch. They must be built in one
 # job because publishing replaces the whole contents of that branch.
 
